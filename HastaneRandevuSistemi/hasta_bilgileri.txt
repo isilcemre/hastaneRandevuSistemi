@@ -1,0 +1,12 @@
+Hasta ID: 12345678901
+Yeni Boy: 173 cm
+Yeni Kilo: 72 kg
+-----------------------------
+Hasta ID: 12345678901
+Yeni Boy: 173 cm
+Yeni Kilo: 72 kg
+-----------------------------
+Hasta ID: 11111111110
+Yeni Boy: 160 cm
+Yeni Kilo: 54 kg
+-----------------------------
