@@ -11,7 +11,7 @@ Bu proje, bir hastanenin hasta kayıt, giriş ve randevu yönetim süreçlerini 
 * **Kişisel Sağlık Takibi:** Hastaların boy, kilo ve yaş bilgilerinin sistem üzerinde güncellenmesi ve takibi.
 * **Veri Kalıcılığı:** Randevu bilgilerinin ve hasta kayıtlarının `.txt` dosyaları üzerinden okunması ve kaydedilmesi.
 
-## 🛠️ Teknik Altyapı (OOP Mimarisi)
+## Teknik Altyapı (OOP Mimarisi)
 
 Proje kapsamında aşağıdaki Java kavramları aktif olarak kullanılmıştır:
 - **Kalıtım (Inheritance):** `Kullanici` sınıfından türetilen `Hasta` ve `Doktor` sınıfları.
